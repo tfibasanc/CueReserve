@@ -53,37 +53,37 @@ const TableCard = ({ id, name, type, status, capacity, hourlyRate, image }: Tabl
       "overflow-hidden transition-all duration-300 hover:scale-[1.02] bg-gradient-card group",
       getBorderGlow(status)
     )}>
-      <div className="relative h-48 overflow-hidden">
+      <div className="relative h-36 overflow-hidden">
         <img
           src={image}
           alt={name}
           className="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-125 brightness-90 contrast-125"
         />
         <div className="absolute inset-0 bg-gradient-to-br from-primary/10 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-        <Badge className={cn('absolute right-3 top-3 shadow-[0_0_15px_rgba(0,0,0,0.8)]', getStatusColor(status))}>
+        <Badge className={cn('absolute right-2 top-2 shadow-[0_0_15px_rgba(0,0,0,0.8)] text-xs', getStatusColor(status))}>
           {status}
         </Badge>
       </div>
       
-      <CardContent className="p-4 relative">
-        <div className="mb-3">
-          <h3 className="text-xl font-bold text-foreground group-hover:text-primary transition-colors mb-1">{name}</h3>
+      <CardContent className="p-3 relative">
+        <div className="mb-2">
+          <h3 className="text-lg font-bold text-foreground group-hover:text-primary transition-colors mb-1">{name}</h3>
           <Badge variant="outline" className="border-primary/30 text-xs">{type}</Badge>
         </div>
         
-        <div className="space-y-2">
+        <div className="space-y-1.5">
           <div className="flex items-center text-sm text-muted-foreground">
             <Users className="mr-2 h-4 w-4" />
             <span>Capacity: {capacity} players</span>
           </div>
-          <div className="flex items-center text-base font-semibold text-primary">
-            <DollarSign className="mr-2 h-5 w-5" />
+          <div className="flex items-center text-sm font-semibold text-primary">
+            <DollarSign className="mr-2 h-4 w-4" />
             <span>₱{hourlyRate}/hour</span>
           </div>
         </div>
       </CardContent>
       
-      <CardFooter className="p-4 pt-0">
+      <CardFooter className="p-3 pt-0">
         <Button
           className={cn(
             "w-full font-semibold",
