@@ -26,8 +26,8 @@ const Tables = () => {
       <div className="container mx-auto px-6 py-16">
         {/* Header */}
         <div className="mb-12">
-          <h1 className="mb-2 text-5xl font-bold text-foreground">Available Tables</h1>
-          <p className="text-xl text-muted-foreground">Choose from our selection of premium billiards tables</p>
+          <h1 className="mb-3 text-6xl md:text-7xl font-bold text-foreground">Available Tables</h1>
+          <p className="text-2xl md:text-3xl text-muted-foreground">Choose from our selection of premium billiards tables</p>
         </div>
 
         {/* Filters */}
