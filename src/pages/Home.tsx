@@ -44,7 +44,7 @@ const Home = () => {
       <Navbar />
       
       {/* Hero Section */}
-      <section className="relative overflow-hidden border-b border-border/50 px-4 py-24 md:py-40">
+      <section className="relative overflow-hidden border-b border-border/50 px-4 pt-12 pb-24 md:pt-16 md:pb-40">
         {/* Background Image with Parallax */}
         <div className="absolute inset-0 overflow-hidden">
           <div 
