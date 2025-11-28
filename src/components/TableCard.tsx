@@ -67,7 +67,7 @@ const TableCard = ({ id, name, type, status, capacity, hourlyRate, image }: Tabl
           </div>
           <div className="flex items-center gap-2 text-lg font-semibold text-foreground">
             <DollarSign className="h-5 w-5" />
-            <span>₱{hourlyRate}/hour</span>
+            <span>{hourlyRate}/hour</span>
           </div>
         </div>
       </CardContent>
