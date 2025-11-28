@@ -93,7 +93,7 @@ export const dummyTables = [
     capacity: 8,
     hourlyRate: 400,
     description: 'Premium table with tournament-grade specifications',
-    image: 'https://images.unsplash.com/photo-1604147706283-d7119b5b822c?w=800',
+    image: '/images/premium-table.png',
   },
   {
     id: 10,
@@ -103,7 +103,7 @@ export const dummyTables = [
     capacity: 8,
     hourlyRate: 400,
     description: 'Premium table with tournament-grade specifications',
-    image: 'https://images.unsplash.com/photo-1604147706283-d7119b5b822c?w=800',
+    image: '/images/premium-table.png',
   },
 ];
 
