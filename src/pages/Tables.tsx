@@ -23,15 +23,15 @@ const Tables = () => {
     <div className="min-h-screen bg-background">
       <Navbar />
       
-      <div className="container mx-auto px-4 py-8">
+      <div className="container mx-auto px-6 py-16">
         {/* Header */}
-        <div className="mb-8">
+        <div className="mb-12">
           <h1 className="mb-2 text-5xl font-bold text-foreground">Available Tables</h1>
           <p className="text-xl text-muted-foreground">Choose from our selection of premium billiards tables</p>
         </div>
 
         {/* Filters */}
-        <div className="mb-6 flex flex-col gap-4 sm:flex-row">
+        <div className="mb-10 flex flex-col gap-4 sm:flex-row">
           <Select value={typeFilter} onValueChange={setTypeFilter}>
             <SelectTrigger className="w-full sm:w-48 text-lg">
               <SelectValue placeholder="Table Type" />
@@ -65,7 +65,7 @@ const Tables = () => {
         {isLoading ? (
           <LoadingSpinner size="lg" text="Loading tables..." />
         ) : filteredTables.length > 0 ? (
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+          <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
             {filteredTables.map((table) => (
               <TableCard key={table.id} {...table} />
             ))}
