@@ -20,19 +20,10 @@ const Tables = () => {
   });
 
   return (
-    <div className="min-h-screen bg-background relative overflow-hidden">
-      {/* Floating Billiard Ball Background Effects */}
-      <div className="fixed inset-0 pointer-events-none overflow-hidden">
-        <div className="absolute top-20 left-10 w-32 h-32 rounded-full bg-primary/20 blur-xl animate-[float-slow_15s_ease-in-out_infinite]" />
-        <div className="absolute top-40 right-20 w-24 h-24 rounded-full bg-success/15 blur-xl animate-[float-slow_18s_ease-in-out_infinite_2s]" />
-        <div className="absolute bottom-32 left-1/4 w-28 h-28 rounded-full bg-primary/15 blur-xl animate-[float-slow_20s_ease-in-out_infinite_4s]" />
-        <div className="absolute bottom-20 right-1/3 w-36 h-36 rounded-full bg-primary/10 blur-2xl animate-[float-slow_22s_ease-in-out_infinite_6s]" />
-        <div className="absolute top-1/3 left-1/2 w-20 h-20 rounded-full bg-success/20 blur-xl animate-[float-slow_16s_ease-in-out_infinite_3s]" />
-      </div>
-
+    <div className="min-h-screen bg-background">
       <Navbar />
       
-      <div className="container mx-auto px-4 py-8 relative z-10">
+      <div className="container mx-auto px-4 py-8">
         {/* Header */}
         <div className="mb-8">
           <h1 className="mb-2 text-3xl font-bold text-foreground">Available Tables</h1>
