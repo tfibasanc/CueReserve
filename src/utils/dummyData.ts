@@ -2,6 +2,7 @@ import { TABLE_TYPES, TABLE_STATUS, BOOKING_STATUS, PAYMENT_METHODS } from './co
 
 // Dummy tables data
 export const dummyTables = [
+  // Standard Tables (4)
   {
     id: 1,
     name: 'Table 101',
@@ -25,6 +26,27 @@ export const dummyTables = [
   {
     id: 3,
     name: 'Table 103',
+    type: TABLE_TYPES.STANDARD,
+    status: TABLE_STATUS.AVAILABLE,
+    capacity: 4,
+    hourlyRate: 250,
+    description: 'Standard 8-ball pool table with professional felt',
+    image: 'https://images.unsplash.com/photo-1604147706283-d7119b5b822c?w=800',
+  },
+  {
+    id: 4,
+    name: 'Table 104',
+    type: TABLE_TYPES.STANDARD,
+    status: TABLE_STATUS.AVAILABLE,
+    capacity: 4,
+    hourlyRate: 250,
+    description: 'Standard 8-ball pool table with professional felt',
+    image: 'https://images.unsplash.com/photo-1604147706283-d7119b5b822c?w=800',
+  },
+  // VIP Tables (4)
+  {
+    id: 5,
+    name: 'VIP 201',
     type: TABLE_TYPES.VIP,
     status: TABLE_STATUS.AVAILABLE,
     capacity: 6,
@@ -33,23 +55,54 @@ export const dummyTables = [
     image: 'https://images.unsplash.com/photo-1604147706283-d7119b5b822c?w=800',
   },
   {
-    id: 4,
-    name: 'Table 104',
-    type: TABLE_TYPES.PREMIUM,
+    id: 6,
+    name: 'VIP 202',
+    type: TABLE_TYPES.VIP,
     status: TABLE_STATUS.RESERVED,
+    capacity: 6,
+    hourlyRate: 500,
+    description: 'VIP table with premium cloth and exclusive seating area',
+    image: 'https://images.unsplash.com/photo-1604147706283-d7119b5b822c?w=800',
+  },
+  {
+    id: 7,
+    name: 'VIP 203',
+    type: TABLE_TYPES.VIP,
+    status: TABLE_STATUS.AVAILABLE,
+    capacity: 6,
+    hourlyRate: 500,
+    description: 'VIP table with premium cloth and exclusive seating area',
+    image: 'https://images.unsplash.com/photo-1604147706283-d7119b5b822c?w=800',
+  },
+  {
+    id: 8,
+    name: 'VIP 204',
+    type: TABLE_TYPES.VIP,
+    status: TABLE_STATUS.OCCUPIED,
+    capacity: 6,
+    hourlyRate: 500,
+    description: 'VIP table with premium cloth and exclusive seating area',
+    image: 'https://images.unsplash.com/photo-1604147706283-d7119b5b822c?w=800',
+  },
+  // Premium Tables (2)
+  {
+    id: 9,
+    name: 'Premium 301',
+    type: TABLE_TYPES.PREMIUM,
+    status: TABLE_STATUS.AVAILABLE,
     capacity: 8,
     hourlyRate: 400,
     description: 'Premium table with tournament-grade specifications',
     image: 'https://images.unsplash.com/photo-1604147706283-d7119b5b822c?w=800',
   },
   {
-    id: 5,
-    name: 'Table 105',
-    type: TABLE_TYPES.STANDARD,
+    id: 10,
+    name: 'Premium 302',
+    type: TABLE_TYPES.PREMIUM,
     status: TABLE_STATUS.AVAILABLE,
-    capacity: 4,
-    hourlyRate: 250,
-    description: 'Standard 8-ball pool table with professional felt',
+    capacity: 8,
+    hourlyRate: 400,
+    description: 'Premium table with tournament-grade specifications',
     image: 'https://images.unsplash.com/photo-1604147706283-d7119b5b822c?w=800',
   },
 ];
@@ -116,7 +169,7 @@ export const dummyUsers = [
 export const dummyStats = {
   todayBookings: 12,
   currentOccupancy: 5,
-  totalTables: 12,
+  totalTables: 10,
   pendingCheckouts: 3,
   todayRevenue: 8500,
   weekRevenue: 45000,
