@@ -14,10 +14,10 @@ export default {
     },
     extend: {
       fontFamily: {
-        'playfair': ['Playfair Display', 'serif'],
-        'inter': ['Inter', 'sans-serif'],
-        'sans': ['Inter', 'sans-serif'],
-        'serif': ['Playfair Display', 'serif'],
+        'cinzel': ['Cinzel', 'serif'],
+        'lato': ['Lato', 'sans-serif'],
+        'sans': ['Lato', 'sans-serif'],
+        'serif': ['Cinzel', 'serif'],
       },
       colors: {
         border: "hsl(var(--border))",
