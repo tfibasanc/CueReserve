@@ -52,7 +52,7 @@ export const dummyTables = [
     capacity: 6,
     hourlyRate: 500,
     description: 'VIP table with premium cloth and exclusive seating area',
-    image: 'https://images.unsplash.com/photo-1604147706283-d7119b5b822c?w=800',
+    image: '/images/vip-table.png',
   },
   {
     id: 6,
@@ -62,7 +62,7 @@ export const dummyTables = [
     capacity: 6,
     hourlyRate: 500,
     description: 'VIP table with premium cloth and exclusive seating area',
-    image: 'https://images.unsplash.com/photo-1604147706283-d7119b5b822c?w=800',
+    image: '/images/vip-table.png',
   },
   {
     id: 7,
@@ -72,7 +72,7 @@ export const dummyTables = [
     capacity: 6,
     hourlyRate: 500,
     description: 'VIP table with premium cloth and exclusive seating area',
-    image: 'https://images.unsplash.com/photo-1604147706283-d7119b5b822c?w=800',
+    image: '/images/vip-table.png',
   },
   {
     id: 8,
@@ -82,7 +82,7 @@ export const dummyTables = [
     capacity: 6,
     hourlyRate: 500,
     description: 'VIP table with premium cloth and exclusive seating area',
-    image: 'https://images.unsplash.com/photo-1604147706283-d7119b5b822c?w=800',
+    image: '/images/vip-table.png',
   },
   // Premium Tables (2)
   {
