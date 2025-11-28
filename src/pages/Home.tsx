@@ -73,13 +73,6 @@ const Home = () => {
         
         <div className="container mx-auto relative z-10">
           <div className="mx-auto max-w-4xl text-center">
-            {/* Glassmorphic Badge */}
-            <div className="mb-8 inline-block animate-[fade-up_0.6s_ease-out]">
-              <Badge className="px-6 py-2.5 rounded-full bg-primary/10 text-primary text-sm font-semibold border-2 border-primary/30 backdrop-blur-xl shadow-[0_0_30px_rgba(78,120,94,0.3)] hover:shadow-[0_0_40px_rgba(78,120,94,0.5)] transition-all duration-300">
-                ⭐ Premium Billiards Experience
-              </Badge>
-            </div>
-            
             {/* Hero Title with Fade-up Animation */}
             <h1 className="mb-6 text-5xl font-bold tracking-tight text-foreground sm:text-6xl md:text-7xl lg:text-8xl animate-[fade-up_0.8s_ease-out_0.2s_both] leading-tight">
               Book Your Perfect
@@ -101,7 +94,7 @@ const Home = () => {
                 onClick={() => navigate('/tables')} 
                 className="w-full sm:w-auto text-lg px-10 py-6 h-auto font-semibold"
               >
-                🎱 Browse Tables
+                Browse Tables
               </Button>
               <Button 
                 size="lg" 
