@@ -100,7 +100,7 @@ const Home = () => {
                 onClick={() => navigate('/register')} 
                 className="w-full sm:w-auto text-lg px-10 py-6 h-auto font-semibold"
               >
-                Get Started Free
+                Sign Up Now
               </Button>
             </div>
             
