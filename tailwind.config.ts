@@ -14,10 +14,10 @@ export default {
     },
     extend: {
       fontFamily: {
-        'cinzel': ['Cinzel', 'serif'],
-        'lato': ['Lato', 'sans-serif'],
-        'sans': ['Lato', 'sans-serif'],
-        'serif': ['Cinzel', 'serif'],
+        'bebas': ['Bebas Neue', 'sans-serif'],
+        'roboto': ['Roboto', 'sans-serif'],
+        'sans': ['Roboto', 'sans-serif'],
+        'serif': ['Bebas Neue', 'sans-serif'],
       },
       colors: {
         border: "hsl(var(--border))",
