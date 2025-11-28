@@ -44,7 +44,7 @@ const Home = () => {
       <Navbar />
       
       {/* Hero Section */}
-      <section className="relative overflow-hidden border-b border-border/50 px-4 pt-12 pb-24 md:pt-16 md:pb-40">
+      <section className="relative overflow-hidden border-b border-border/50 px-4 pt-8 pb-16 md:pt-12 md:pb-24">
         {/* Background Image with Parallax */}
         <div className="absolute inset-0 overflow-hidden">
           <div 
@@ -75,17 +75,17 @@ const Home = () => {
         <div className="container mx-auto relative z-10">
           <div className="mx-auto max-w-4xl text-center">
             {/* Logo */}
-            <div className="mb-10 flex justify-center animate-[fade-up_0.8s_ease-out_0.2s_both]">
+            <div className="mb-6 flex justify-center animate-[fade-up_0.8s_ease-out_0.2s_both]">
               <img src={logo} alt="CueReserve" className="h-80 w-auto" />
             </div>
             
             {/* Tagline with Personality */}
-            <p className="mb-12 text-lg text-muted-foreground/90 sm:text-xl max-w-3xl mx-auto leading-relaxed animate-[fade-up_1s_ease-out_0.6s_both]">
+            <p className="mb-8 text-lg text-muted-foreground/90 sm:text-xl max-w-3xl mx-auto leading-relaxed animate-[fade-up_1s_ease-out_0.6s_both]">
               Step into excellence. Reserve premium tables, compete with the best, and experience billiards like never before.
             </p>
             
             {/* CTA Buttons with Animations */}
-            <div className="flex flex-col items-center justify-center gap-5 sm:flex-row mb-16 animate-[fade-up_1s_ease-out_0.8s_both]">
+            <div className="flex flex-col items-center justify-center gap-5 sm:flex-row mb-12 animate-[fade-up_1s_ease-out_0.8s_both]">
               <Button 
                 size="lg" 
                 variant="premium" 
