@@ -76,11 +76,11 @@ const Home = () => {
           <div className="mx-auto max-w-4xl text-center">
             {/* Logo */}
             <div className="mb-10 flex justify-center animate-[fade-up_0.8s_ease-out_0.2s_both]">
-              <img src={logo} alt="CueReserve" className="h-64 w-auto" />
+              <img src={logo} alt="CueReserve" className="h-80 w-auto" />
             </div>
             
             {/* Tagline with Personality */}
-            <p className="mb-12 text-xl text-muted-foreground/90 sm:text-2xl max-w-3xl mx-auto leading-relaxed animate-[fade-up_1s_ease-out_0.6s_both]">
+            <p className="mb-12 text-lg text-muted-foreground/90 sm:text-xl max-w-3xl mx-auto leading-relaxed animate-[fade-up_1s_ease-out_0.6s_both]">
               Step into excellence. Reserve premium tables, compete with the best, and experience billiards like never before.
             </p>
             
