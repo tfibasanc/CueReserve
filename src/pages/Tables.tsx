@@ -26,20 +26,20 @@ const Tables = () => {
       <div className="container mx-auto px-4 py-8">
         {/* Header */}
         <div className="mb-8">
-          <h1 className="mb-2 text-3xl font-bold text-foreground">Available Tables</h1>
-          <p className="text-muted-foreground">Choose from our selection of premium billiards tables</p>
+          <h1 className="mb-2 text-5xl font-bold text-foreground">Available Tables</h1>
+          <p className="text-xl text-muted-foreground">Choose from our selection of premium billiards tables</p>
         </div>
 
         {/* Filters */}
         <div className="mb-6 flex flex-col gap-4 sm:flex-row">
           <Select value={typeFilter} onValueChange={setTypeFilter}>
-            <SelectTrigger className="w-full sm:w-48">
+            <SelectTrigger className="w-full sm:w-48 text-lg">
               <SelectValue placeholder="Table Type" />
             </SelectTrigger>
             <SelectContent>
-              <SelectItem value="all">All Types</SelectItem>
+              <SelectItem value="all" className="text-lg">All Types</SelectItem>
               {Object.values(TABLE_TYPES).map((type) => (
-                <SelectItem key={type} value={type}>
+                <SelectItem key={type} value={type} className="text-lg">
                   {type}
                 </SelectItem>
               ))}
@@ -47,13 +47,13 @@ const Tables = () => {
           </Select>
 
           <Select value={statusFilter} onValueChange={setStatusFilter}>
-            <SelectTrigger className="w-full sm:w-48">
+            <SelectTrigger className="w-full sm:w-48 text-lg">
               <SelectValue placeholder="Status" />
             </SelectTrigger>
             <SelectContent>
-              <SelectItem value="all">All Status</SelectItem>
+              <SelectItem value="all" className="text-lg">All Status</SelectItem>
               {Object.values(TABLE_STATUS).map((status) => (
-                <SelectItem key={status} value={status}>
+                <SelectItem key={status} value={status} className="text-lg">
                   {status}
                 </SelectItem>
               ))}
