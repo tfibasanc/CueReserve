@@ -11,7 +11,7 @@ export const dummyTables = [
     capacity: 4,
     hourlyRate: 250,
     description: 'Standard 8-ball pool table with professional felt',
-    image: 'https://images.unsplash.com/photo-1604147706283-d7119b5b822c?w=800',
+    image: '/images/standard-table.jpg',
   },
   {
     id: 2,
@@ -21,7 +21,7 @@ export const dummyTables = [
     capacity: 4,
     hourlyRate: 250,
     description: 'Standard 8-ball pool table with professional felt',
-    image: 'https://images.unsplash.com/photo-1604147706283-d7119b5b822c?w=800',
+    image: '/images/standard-table.jpg',
   },
   {
     id: 3,
@@ -31,7 +31,7 @@ export const dummyTables = [
     capacity: 4,
     hourlyRate: 250,
     description: 'Standard 8-ball pool table with professional felt',
-    image: 'https://images.unsplash.com/photo-1604147706283-d7119b5b822c?w=800',
+    image: '/images/standard-table.jpg',
   },
   {
     id: 4,
@@ -41,7 +41,7 @@ export const dummyTables = [
     capacity: 4,
     hourlyRate: 250,
     description: 'Standard 8-ball pool table with professional felt',
-    image: 'https://images.unsplash.com/photo-1604147706283-d7119b5b822c?w=800',
+    image: '/images/standard-table.jpg',
   },
   // VIP Tables (4)
   {
