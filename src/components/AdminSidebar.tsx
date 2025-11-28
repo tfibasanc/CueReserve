@@ -36,12 +36,8 @@ const AdminSidebar = () => {
     <aside className="flex h-screen w-64 flex-col border-r border-border bg-card">
       {/* Logo */}
       <div className="flex h-16 items-center border-b border-border px-6">
-        <div className="flex items-center space-x-3">
-          <img src={logo} alt="CueReserve Logo" className="h-10 w-auto" />
-          <div>
-            <span className="text-lg font-bold text-foreground">CueReserve</span>
-            <p className="text-xs text-muted-foreground">Admin Panel</p>
-          </div>
+        <div className="flex items-center">
+          <img src={logo} alt="CueReserve Admin" className="h-12 w-auto" />
         </div>
       </div>
 
