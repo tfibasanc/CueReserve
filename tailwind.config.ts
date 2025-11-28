@@ -14,10 +14,10 @@ export default {
     },
     extend: {
       fontFamily: {
-        'cinzel': ['Cinzel', 'serif'],
-        'lato': ['Lato', 'sans-serif'],
-        'sans': ['Lato', 'sans-serif'],
-        'serif': ['Cinzel', 'serif'],
+        'cormorant': ['Cormorant Garamond', 'serif'],
+        'work': ['Work Sans', 'sans-serif'],
+        'sans': ['Work Sans', 'sans-serif'],
+        'serif': ['Cormorant Garamond', 'serif'],
       },
       colors: {
         border: "hsl(var(--border))",
