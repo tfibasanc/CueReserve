@@ -22,10 +22,10 @@ const Tables = () => {
   return (
     <div className="min-h-screen bg-background relative">
       <div 
-        className="absolute inset-0 bg-cover bg-center opacity-20"
+        className="absolute inset-0 bg-cover bg-center opacity-40"
         style={{ backgroundImage: 'url(/images/tables-bg.png)' }}
       />
-      <div className="absolute inset-0 bg-gradient-to-b from-background/80 via-background/90 to-background" />
+      <div className="absolute inset-0 bg-gradient-to-b from-background/50 via-background/60 to-background/80" />
       <div className="relative z-10">
         <Navbar />
       
