@@ -11,6 +11,7 @@ import {
 } from 'lucide-react';
 import { useAuth } from '@/context/AuthContext';
 import { useNavigate } from 'react-router-dom';
+import logo from '@/assets/logo.png';
 
 const menuItems = [
   { icon: LayoutDashboard, label: 'Dashboard', path: '/admin' },
@@ -35,10 +36,8 @@ const AdminSidebar = () => {
     <aside className="flex h-screen w-64 flex-col border-r border-border bg-card">
       {/* Logo */}
       <div className="flex h-16 items-center border-b border-border px-6">
-        <div className="flex items-center space-x-2">
-          <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-primary">
-            <span className="text-xl font-bold text-primary-foreground">C</span>
-          </div>
+        <div className="flex items-center space-x-3">
+          <img src={logo} alt="CueReserve Logo" className="h-10 w-auto" />
           <div>
             <span className="text-lg font-bold text-foreground">CueReserve</span>
             <p className="text-xs text-muted-foreground">Admin Panel</p>
