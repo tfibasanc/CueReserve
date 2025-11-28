@@ -59,7 +59,7 @@ const TableCard = ({ id, name, type, status, capacity, hourlyRate, image }: Tabl
           alt={name}
           className="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-125 brightness-90 contrast-125"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-background via-background/50 to-transparent" />
+        <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-[#24342A] via-[#24342A]/60 to-transparent" />
         <div className="absolute inset-0 bg-gradient-to-br from-primary/10 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
         <Badge className={cn('absolute right-3 top-3 shadow-[0_0_15px_rgba(0,0,0,0.8)]', getStatusColor(status))}>
           {status}
