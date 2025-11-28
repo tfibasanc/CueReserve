@@ -4,6 +4,7 @@ import { Card, CardContent } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import Navbar from '@/components/Navbar';
 import { Calendar, Clock, Shield, Zap, Users, TableProperties, Bell, TrendingUp } from 'lucide-react';
+import logo from '@/assets/logo.png';
 
 const Home = () => {
   const navigate = useNavigate();
@@ -73,13 +74,10 @@ const Home = () => {
         
         <div className="container mx-auto relative z-10">
           <div className="mx-auto max-w-4xl text-center">
-            {/* Hero Title with Fade-up Animation */}
-            <h1 className="mb-6 text-5xl font-bold tracking-tight text-foreground sm:text-6xl md:text-7xl lg:text-8xl animate-[fade-up_0.8s_ease-out_0.2s_both] leading-tight">
-              Book Your Perfect
-              <span className="block mt-3 bg-gradient-primary bg-clip-text text-transparent drop-shadow-[0_0_30px_rgba(78,120,94,0.5)] animate-[fade-up_1s_ease-out_0.4s_both]">
-                Billiards Table
-              </span>
-            </h1>
+            {/* Logo */}
+            <div className="mb-10 flex justify-center animate-[fade-up_0.8s_ease-out_0.2s_both]">
+              <img src={logo} alt="CueReserve" className="h-32 w-auto" />
+            </div>
             
             {/* Tagline with Personality */}
             <p className="mb-12 text-xl text-muted-foreground/90 sm:text-2xl max-w-3xl mx-auto leading-relaxed animate-[fade-up_1s_ease-out_0.6s_both]">

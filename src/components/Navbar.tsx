@@ -28,8 +28,8 @@ const Navbar = () => {
       <div className="container mx-auto px-4">
         <div className="flex h-16 items-center justify-between">
           {/* Logo */}
-          <Link to="/" className="flex items-center">
-            <img src={logo} alt="CueReserve Logo" className="h-6 w-auto" />
+          <Link to="/" className="flex items-center space-x-3">
+            <span className="text-xl font-bold text-foreground">CueReserve</span>
           </Link>
 
           {/* Desktop Navigation */}
