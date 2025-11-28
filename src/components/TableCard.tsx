@@ -37,15 +37,16 @@ const TableCard = ({ id, name, type, status, capacity, hourlyRate, image }: Tabl
 
   return (
     <Card className={cn(
-      "overflow-hidden transition-all duration-200 hover:translate-y-[-6px] group rounded-2xl",
+      "overflow-hidden transition-all duration-300 ease-out hover:translate-y-[-8px] group rounded-2xl",
       "border-2 border-border/50 bg-card/50 backdrop-blur-sm",
-      "shadow-[0_4px_12px_rgba(0,0,0,0.1)] hover:shadow-[0_8px_24px_rgba(0,0,0,0.15)]"
+      "shadow-[0_4px_12px_rgba(0,0,0,0.08)] hover:shadow-[0_12px_32px_rgba(0,0,0,0.18)]",
+      "hover:border-border/80"
     )}>
       <div className="relative h-48 overflow-hidden">
         <img
           src={image}
           alt={name}
-          className="h-full w-full object-cover object-center transition-transform duration-300 group-hover:scale-105"
+          className="h-full w-full object-cover object-center transition-transform duration-500 ease-out group-hover:scale-110 group-hover:brightness-110"
         />
         <Badge className={cn('absolute right-4 top-4 shadow-md font-medium', getStatusColor(status))}>
           {status}
@@ -75,9 +76,9 @@ const TableCard = ({ id, name, type, status, capacity, hourlyRate, image }: Tabl
       <CardFooter className="p-6 pt-0">
         <Button
           className={cn(
-            "w-full font-semibold transition-all duration-200",
+            "w-full font-semibold transition-all duration-300 ease-out",
             isAvailable 
-              ? "bg-[#34d399] hover:bg-[#34d399]/90 text-white" 
+              ? "bg-[#34d399] hover:bg-[#34d399]/90 text-white hover:shadow-[0_4px_16px_rgba(52,211,153,0.3)] hover:translate-y-[-1px]" 
               : "bg-muted/50 text-muted-foreground cursor-not-allowed"
           )}
           onClick={() => navigate(`/table/${id}`)}
