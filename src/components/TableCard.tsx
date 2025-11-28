@@ -35,42 +35,62 @@ const TableCard = ({ id, name, type, status, capacity, hourlyRate, image }: Tabl
 
   const isAvailable = status === 'Available';
 
+  const getBorderGlow = (status: string) => {
+    switch (status) {
+      case 'Available':
+        return 'border-2 border-success shadow-[0_0_20px_rgba(34,197,94,0.6)] hover:shadow-[0_0_30px_rgba(34,197,94,0.8)]';
+      case 'Occupied':
+        return 'border-2 border-destructive shadow-[0_0_20px_rgba(239,68,68,0.6)] hover:shadow-[0_0_30px_rgba(239,68,68,0.8)]';
+      case 'Reserved':
+        return 'border-2 border-warning shadow-[0_0_20px_rgba(251,191,36,0.6)] hover:shadow-[0_0_30px_rgba(251,191,36,0.8)]';
+      default:
+        return 'border-2 border-muted shadow-lg';
+    }
+  };
+
   return (
-    <Card className="overflow-hidden transition-all duration-300 hover:shadow-elevated hover:scale-105 bg-gradient-card border-border hover:border-primary/30 group">
+    <Card className={cn(
+      "overflow-hidden transition-all duration-300 hover:scale-[1.02] bg-gradient-card group",
+      getBorderGlow(status)
+    )}>
       <div className="relative h-48 overflow-hidden">
         <img
           src={image}
           alt={name}
-          className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110"
+          className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-110 brightness-90 contrast-125"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-background/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
-        <Badge className={cn('absolute right-2 top-2 shadow-lg', getStatusColor(status))}>
+        <div className="absolute inset-0 bg-gradient-to-t from-background via-background/50 to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-br from-primary/10 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+        <Badge className={cn('absolute right-3 top-3 shadow-[0_0_15px_rgba(0,0,0,0.8)]', getStatusColor(status))}>
           {status}
         </Badge>
       </div>
       
-      <CardContent className="p-4">
-        <div className="mb-2 flex items-center justify-between">
-          <h3 className="text-lg font-semibold text-foreground group-hover:text-primary transition-colors">{name}</h3>
-          <Badge variant="outline" className="border-primary/30">{type}</Badge>
+      <CardContent className="p-4 relative">
+        <div className="mb-3">
+          <h3 className="text-xl font-bold text-foreground group-hover:text-primary transition-colors mb-1">{name}</h3>
+          <Badge variant="outline" className="border-primary/30 text-xs">{type}</Badge>
         </div>
         
         <div className="space-y-2">
-          <div className="flex items-center text-sm text-muted-foreground group-hover:text-foreground transition-colors">
+          <div className="flex items-center text-sm text-muted-foreground">
             <Users className="mr-2 h-4 w-4" />
             <span>Capacity: {capacity} players</span>
           </div>
-          <div className="flex items-center text-sm font-medium text-foreground">
-            <DollarSign className="mr-2 h-4 w-4 text-primary" />
-            <span className="text-primary">₱{hourlyRate}/hour</span>
+          <div className="flex items-center text-base font-semibold text-primary">
+            <DollarSign className="mr-2 h-5 w-5" />
+            <span>₱{hourlyRate}/hour</span>
           </div>
         </div>
       </CardContent>
       
       <CardFooter className="p-4 pt-0">
         <Button
-          className="w-full"
-          variant={isAvailable ? "premium" : "outline"}
+          className={cn(
+            "w-full font-semibold",
+            isAvailable && "bg-success hover:bg-success/90 text-white shadow-[0_0_20px_rgba(34,197,94,0.4)] hover:shadow-[0_0_30px_rgba(34,197,94,0.6)] hover:-translate-y-0.5 transition-all"
+          )}
+          variant={isAvailable ? "default" : "outline"}
           onClick={() => navigate(`/table/${id}`)}
           disabled={!isAvailable}
         >
