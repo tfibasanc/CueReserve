@@ -35,11 +35,17 @@ const Home = () => {
       <Navbar />
       
       {/* Hero Section */}
-      <section className="relative overflow-hidden border-b border-border bg-gradient-hero px-4 py-20 md:py-32">
-        {/* Animated background elements */}
+      <section className="relative overflow-hidden border-b border-border px-4 py-20 md:py-32">
+        {/* Background Image */}
         <div className="absolute inset-0 overflow-hidden">
-          <div className="absolute -top-40 -right-40 h-80 w-80 rounded-full bg-primary/10 blur-3xl animate-float" />
-          <div className="absolute -bottom-40 -left-40 h-80 w-80 rounded-full bg-primary/10 blur-3xl animate-float" style={{ animationDelay: '2s' }} />
+          <div 
+            className="absolute inset-0 bg-cover bg-center bg-no-repeat"
+            style={{ backgroundImage: 'url(/images/billiards-hall-bg.jpg)' }}
+          />
+          {/* Dark overlay for text readability */}
+          <div className="absolute inset-0 bg-background/80 backdrop-blur-[2px]" />
+          {/* Animated gradient overlay */}
+          <div className="absolute inset-0 bg-gradient-to-b from-background/60 via-transparent to-background/60" />
         </div>
         
         <div className="container mx-auto relative z-10">
