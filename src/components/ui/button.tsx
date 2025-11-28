@@ -9,13 +9,13 @@ const buttonVariants = cva(
   {
     variants: {
       variant: {
-        default: "bg-primary/80 text-primary-foreground hover:bg-primary/70 shadow-sm hover:shadow-md transition-all duration-300",
+        default: "bg-primary/80 text-primary-foreground hover:bg-primary/70 shadow-[0_0_20px_rgba(78,120,94,0.4)] hover:shadow-[0_0_30px_rgba(78,120,94,0.6),0_4px_20px_rgba(0,0,0,0.3)] hover:-translate-y-0.5 transition-all duration-300",
         destructive: "bg-destructive text-destructive-foreground hover:bg-destructive/90",
-        outline: "border-2 border-primary/20 bg-background/50 backdrop-blur-sm hover:bg-primary/10 hover:border-primary/40 transition-all duration-300",
+        outline: "border-2 border-primary/30 bg-background/50 backdrop-blur-sm hover:bg-primary/10 hover:border-primary/50 hover:shadow-[0_0_20px_rgba(78,120,94,0.3)] hover:-translate-y-0.5 transition-all duration-300",
         secondary: "bg-secondary text-secondary-foreground hover:bg-secondary/80",
         ghost: "hover:bg-accent hover:text-accent-foreground",
         link: "text-primary underline-offset-4 hover:underline",
-        premium: "bg-gradient-primary text-primary-foreground shadow-sm hover:shadow-md transition-all duration-300 hover:scale-105",
+        premium: "bg-gradient-primary text-primary-foreground shadow-[0_0_25px_rgba(78,120,94,0.5),0_4px_20px_rgba(0,0,0,0.2)] hover:shadow-[0_0_40px_rgba(78,120,94,0.7),0_8px_30px_rgba(0,0,0,0.3)] transition-all duration-300 hover:scale-[1.02] hover:-translate-y-1",
       },
       size: {
         default: "h-10 px-4 py-2",
