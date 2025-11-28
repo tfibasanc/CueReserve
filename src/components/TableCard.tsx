@@ -37,11 +37,10 @@ const TableCard = ({ id, name, type, status, capacity, hourlyRate, image }: Tabl
 
   return (
     <Card className={cn(
-      "overflow-hidden transition-all duration-300 ease-out hover:translate-y-[-8px] group rounded-2xl relative",
+      "overflow-hidden transition-all duration-300 ease-out hover:translate-y-[-8px] group rounded-2xl",
       "border-2 border-border/50 bg-card/50 backdrop-blur-sm",
       "shadow-[0_4px_12px_rgba(0,0,0,0.08)] hover:shadow-[0_12px_32px_rgba(0,0,0,0.18)]",
-      "hover:border-border/80",
-      isAvailable && "before:absolute before:inset-0 before:z-10 before:pointer-events-none before:animate-shimmer before:bg-gradient-to-r before:from-transparent before:via-white/5 before:to-transparent"
+      "hover:border-border/80"
     )}>
       <div className="relative h-48 overflow-hidden">
         <img
