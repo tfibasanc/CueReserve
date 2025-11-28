@@ -76,7 +76,7 @@ const Home = () => {
           <div className="mx-auto max-w-4xl text-center">
             {/* Logo */}
             <div className="mb-6 flex justify-center animate-[fade-up_0.8s_ease-out_0.2s_both]">
-              <img src={logo} alt="CueReserve" className="h-96 w-auto" />
+              <img src={logo} alt="CueReserve" className="h-[32rem] w-auto" />
             </div>
             
             {/* Tagline with Personality */}
