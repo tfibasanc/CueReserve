@@ -37,7 +37,7 @@ const AdminSidebar = () => {
       {/* Logo */}
       <div className="flex h-16 items-center border-b border-border px-6">
         <div className="flex items-center">
-          <img src={logo} alt="CueReserve Admin" className="h-30 w-auto" />
+          <img src={logo} alt="CueReserve Admin" className="h-23 w-auto" />
         </div>
       </div>
 
