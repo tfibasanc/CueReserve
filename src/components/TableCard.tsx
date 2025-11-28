@@ -1,7 +1,7 @@
 import { Card, CardContent, CardFooter } from '@/components/ui/card';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
-import { Users, DollarSign } from 'lucide-react';
+import { Users } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
 import { cn } from '@/lib/utils';
 
@@ -65,8 +65,7 @@ const TableCard = ({ id, name, type, status, capacity, hourlyRate, image }: Tabl
             <Users className="h-4 w-4" />
             <span>Capacity: {capacity} players</span>
           </div>
-          <div className="flex items-center gap-2 text-lg font-semibold text-foreground">
-            <DollarSign className="h-5 w-5" />
+          <div className="text-lg font-semibold text-foreground">
             <span>{hourlyRate}/hour</span>
           </div>
         </div>
