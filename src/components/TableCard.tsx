@@ -21,9 +21,9 @@ const TableCard = ({ id, name, type, status, capacity, hourlyRate, image }: Tabl
   const getStatusColor = (status: string) => {
     switch (status) {
       case 'Available':
-        return 'bg-success text-white';
+        return 'bg-[#34d399] text-white';
       case 'Occupied':
-        return 'bg-destructive text-white';
+        return 'bg-[#f87171] text-white';
       case 'Reserved':
         return 'bg-warning text-white';
       case 'Maintenance':
@@ -35,61 +35,51 @@ const TableCard = ({ id, name, type, status, capacity, hourlyRate, image }: Tabl
 
   const isAvailable = status === 'Available';
 
-  const getBorderGlow = (status: string) => {
-    switch (status) {
-      case 'Available':
-        return 'border-2 border-success shadow-[0_0_20px_rgba(34,197,94,0.6)] hover:shadow-[0_0_30px_rgba(34,197,94,0.8)]';
-      case 'Occupied':
-        return 'border-2 border-destructive shadow-[0_0_20px_rgba(239,68,68,0.6)] hover:shadow-[0_0_30px_rgba(239,68,68,0.8)]';
-      case 'Reserved':
-        return 'border-2 border-warning shadow-[0_0_20px_rgba(251,191,36,0.6)] hover:shadow-[0_0_30px_rgba(251,191,36,0.8)]';
-      default:
-        return 'border-2 border-muted shadow-lg';
-    }
-  };
-
   return (
     <Card className={cn(
-      "overflow-hidden transition-all duration-300 hover:scale-[1.02] bg-gradient-card group",
-      getBorderGlow(status)
+      "overflow-hidden transition-all duration-200 hover:translate-y-[-6px] group rounded-2xl",
+      "border-2 border-border/50 bg-card/50 backdrop-blur-sm",
+      "shadow-[0_4px_12px_rgba(0,0,0,0.1)] hover:shadow-[0_8px_24px_rgba(0,0,0,0.15)]"
     )}>
       <div className="relative h-48 overflow-hidden">
         <img
           src={image}
           alt={name}
-          className="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-125 brightness-90 contrast-125"
+          className="h-full w-full object-cover object-center transition-transform duration-300 group-hover:scale-105"
         />
-        <div className="absolute inset-0 bg-gradient-to-br from-primary/10 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-        <Badge className={cn('absolute right-3 top-3 shadow-[0_0_15px_rgba(0,0,0,0.8)]', getStatusColor(status))}>
+        <Badge className={cn('absolute right-4 top-4 shadow-md font-medium', getStatusColor(status))}>
           {status}
         </Badge>
       </div>
+
+      <div className="h-px bg-border/30" />
       
-      <CardContent className="p-4 relative">
-        <div className="mb-3">
-          <h3 className="text-xl font-bold text-foreground group-hover:text-primary transition-colors mb-1">{name}</h3>
-          <Badge variant="outline" className="border-primary/30 text-xs">{type}</Badge>
+      <CardContent className="p-6 space-y-4">
+        <div>
+          <h3 className="text-2xl font-bold text-foreground mb-2">{name}</h3>
+          <Badge variant="outline" className="border-border/50 text-xs font-medium">{type}</Badge>
         </div>
         
-        <div className="space-y-2">
-          <div className="flex items-center text-sm text-muted-foreground">
-            <Users className="mr-2 h-4 w-4" />
+        <div className="space-y-3">
+          <div className="flex items-center gap-2 text-sm text-muted-foreground/80">
+            <Users className="h-4 w-4" />
             <span>Capacity: {capacity} players</span>
           </div>
-          <div className="flex items-center text-base font-semibold text-primary">
-            <DollarSign className="mr-2 h-5 w-5" />
+          <div className="flex items-center gap-2 text-lg font-semibold text-foreground">
+            <DollarSign className="h-5 w-5" />
             <span>₱{hourlyRate}/hour</span>
           </div>
         </div>
       </CardContent>
       
-      <CardFooter className="p-4 pt-0">
+      <CardFooter className="p-6 pt-0">
         <Button
           className={cn(
-            "w-full font-semibold",
-            isAvailable && "bg-success hover:bg-success/90 text-white shadow-[0_0_20px_rgba(34,197,94,0.4)] hover:shadow-[0_0_30px_rgba(34,197,94,0.6)] hover:-translate-y-0.5 transition-all"
+            "w-full font-semibold transition-all duration-200",
+            isAvailable 
+              ? "bg-[#34d399] hover:bg-[#34d399]/90 text-white" 
+              : "bg-muted/50 text-muted-foreground cursor-not-allowed"
           )}
-          variant={isAvailable ? "default" : "outline"}
           onClick={() => navigate(`/table/${id}`)}
           disabled={!isAvailable}
         >
