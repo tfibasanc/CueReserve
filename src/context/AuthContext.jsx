@@ -1,22 +1,6 @@
-import { createContext, useContext, useState, useEffect, ReactNode } from 'react';
+import { createContext, useContext, useState, useEffect } from 'react';
 
-interface User {
-  id: number;
-  name: string;
-  email: string;
-  role: 'customer' | 'admin' | 'staff';
-}
-
-interface AuthContextType {
-  user: User | null;
-  login: (email: string, password: string) => Promise<void>;
-  register: (name: string, email: string, password: string) => Promise<void>;
-  logout: () => void;
-  isAuthenticated: boolean;
-  isAdmin: boolean;
-}
-
-const AuthContext = createContext<AuthContextType | undefined>(undefined);
+const AuthContext = createContext(undefined);
 
 export const useAuth = () => {
   const context = useContext(AuthContext);
@@ -26,8 +10,8 @@ export const useAuth = () => {
   return context;
 };
 
-export const AuthProvider = ({ children }: { children: ReactNode }) => {
-  const [user, setUser] = useState<User | null>(null);
+export const AuthProvider = ({ children }) => {
+  const [user, setUser] = useState(null);
 
   useEffect(() => {
     // Check for stored auth on mount
@@ -37,12 +21,12 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
     }
   }, []);
 
-  const login = async (email: string, password: string) => {
+  const login = async (email, password) => {
     // Dummy login - replace with actual API call
     // Admin credentials: admin@cuereserve.com / admin123
     // User credentials: user@example.com / user123
     
-    let mockUser: User;
+    let mockUser;
     
     if (email === 'admin@cuereserve.com' && password === 'admin123') {
       mockUser = {
@@ -67,9 +51,9 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
     localStorage.setItem('token', 'dummy-jwt-token');
   };
 
-  const register = async (name: string, email: string, password: string) => {
+  const register = async (name, email, password) => {
     // Dummy registration - replace with actual API call
-    const mockUser: User = {
+    const mockUser = {
       id: Date.now(),
       name,
       email,

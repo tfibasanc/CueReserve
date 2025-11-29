@@ -2,7 +2,6 @@ import { Link, useNavigate } from 'react-router-dom';
 import { Button } from '@/components/ui/button';
 import { useAuth } from '@/context/AuthContext';
 import { Menu, User, LogOut } from 'lucide-react';
-import logo from '@/assets/logo.png';
 import {
   DropdownMenu,
   DropdownMenuContent,
