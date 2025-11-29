@@ -181,7 +181,7 @@ const Home = () => {
       {/* Footer */}
       <footer className="border-t border-border/50 px-4 py-10">
         <div className="container mx-auto text-center text-sm text-muted-foreground">
-          <p>&copy; 2024 CueReserve. All Rights Reserved.</p>
+          <p>&copy; 2025 CueReserve. All Rights Reserved.</p>
         </div>
       </footer>
     </div>
