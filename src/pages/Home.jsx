@@ -1,9 +1,8 @@
 import { useNavigate } from 'react-router-dom';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
-import { Badge } from '@/components/ui/badge';
 import Navbar from '@/components/Navbar';
-import { Calendar, Clock, Shield, Zap, Users, TableProperties, Bell, TrendingUp } from 'lucide-react';
+import { Calendar, Clock, Shield, Zap, Users, TableProperties, Bell } from 'lucide-react';
 import logo from '@/assets/logo.png';
 
 const Home = () => {

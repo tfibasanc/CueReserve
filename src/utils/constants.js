@@ -3,7 +3,7 @@ export const TABLE_TYPES = {
   STANDARD: 'Standard',
   VIP: 'VIP',
   PREMIUM: 'Premium',
-} as const;
+};
 
 // Table status
 export const TABLE_STATUS = {
@@ -11,7 +11,7 @@ export const TABLE_STATUS = {
   OCCUPIED: 'Occupied',
   RESERVED: 'Reserved',
   MAINTENANCE: 'Maintenance',
-} as const;
+};
 
 // Booking status
 export const BOOKING_STATUS = {
@@ -19,13 +19,13 @@ export const BOOKING_STATUS = {
   CONFIRMED: 'Confirmed',
   CANCELLED: 'Cancelled',
   COMPLETED: 'Completed',
-} as const;
+};
 
 // Payment methods
 export const PAYMENT_METHODS = {
   CASH: 'Cash',
   GCASH: 'GCash',
-} as const;
+};
 
 // Time slots (24-hour format)
 export const TIME_SLOTS = [
