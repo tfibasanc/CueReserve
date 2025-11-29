@@ -1,6 +1,17 @@
 import { Card, CardContent } from '@/components/ui/card';
+import { LucideIcon } from 'lucide-react';
 
-const StatCard = ({ title, value, icon: Icon, trend }) => {
+interface StatCardProps {
+  title: string;
+  value: string | number;
+  icon: LucideIcon;
+  trend?: {
+    value: number;
+    isPositive: boolean;
+  };
+}
+
+const StatCard = ({ title, value, icon: Icon, trend }: StatCardProps) => {
   return (
     <Card>
       <CardContent className="p-6">

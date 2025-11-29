@@ -8,36 +8,23 @@ import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle }
 import { toast } from 'sonner';
 import { Loader2 } from 'lucide-react';
 
-const Register = () => {
-  const [name, setName] = useState('');
+const Login = () => {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
-  const [confirmPassword, setConfirmPassword] = useState('');
   const [isLoading, setIsLoading] = useState(false);
-  const { register } = useAuth();
+  const { login } = useAuth();
   const navigate = useNavigate();
 
-  const handleSubmit = async (e) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-
-    if (password !== confirmPassword) {
-      toast.error('Passwords do not match');
-      return;
-    }
-
-    if (password.length < 6) {
-      toast.error('Password must be at least 6 characters');
-      return;
-    }
-
     setIsLoading(true);
 
     try {
-      await register(name, email, password);
-      toast.success('Registration successful!');
+      await login(email, password);
+      toast.success('Login successful!');
       navigate('/tables');
     } catch (error) {
-      toast.error('Registration failed. Please try again.');
+      toast.error('Invalid email or password. Try: user@example.com / user123');
     } finally {
       setIsLoading(false);
     }
@@ -52,30 +39,19 @@ const Register = () => {
               <span className="text-2xl font-bold text-primary-foreground">C</span>
             </div>
           </div>
-          <CardTitle className="text-center text-2xl">Create an account</CardTitle>
+          <CardTitle className="text-center text-2xl">Welcome back</CardTitle>
           <CardDescription className="text-center">
-            Enter your information to get started
+            Enter your credentials to access your account
           </CardDescription>
         </CardHeader>
         <form onSubmit={handleSubmit}>
           <CardContent className="space-y-4">
             <div className="space-y-2">
-              <Label htmlFor="name">Full Name</Label>
-              <Input
-                id="name"
-                type="text"
-                placeholder="John Doe"
-                value={name}
-                onChange={(e) => setName(e.target.value)}
-                required
-              />
-            </div>
-            <div className="space-y-2">
               <Label htmlFor="email">Email</Label>
               <Input
                 id="email"
                 type="email"
-                placeholder="john@example.com"
+                placeholder="user@example.com"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 required
@@ -86,23 +62,18 @@ const Register = () => {
               <Input
                 id="password"
                 type="password"
-                placeholder="Create a password"
+                placeholder="Enter your password"
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 required
-                minLength={6}
               />
             </div>
-            <div className="space-y-2">
-              <Label htmlFor="confirmPassword">Confirm Password</Label>
-              <Input
-                id="confirmPassword"
-                type="password"
-                placeholder="Confirm your password"
-                value={confirmPassword}
-                onChange={(e) => setConfirmPassword(e.target.value)}
-                required
-              />
+            <div className="rounded-lg bg-muted p-3">
+              <p className="text-xs text-muted-foreground">
+                <strong>Demo credentials:</strong><br />
+                User: user@example.com / user123<br />
+                Admin: admin@cuereserve.com / admin123
+              </p>
             </div>
           </CardContent>
           <CardFooter className="flex flex-col space-y-4">
@@ -110,16 +81,16 @@ const Register = () => {
               {isLoading ? (
                 <>
                   <Loader2 className="mr-2 h-4 w-4 animate-spin" />
-                  Creating account...
+                  Logging in...
                 </>
               ) : (
-                'Create Account'
+                'Login'
               )}
             </Button>
             <p className="text-center text-sm text-muted-foreground">
-              Already have an account?{' '}
-              <Link to="/login" className="font-medium text-primary hover:underline">
-                Login
+              Don't have an account?{' '}
+              <Link to="/register" className="font-medium text-primary hover:underline">
+                Sign up
               </Link>
             </p>
           </CardFooter>
@@ -129,4 +100,4 @@ const Register = () => {
   );
 };
 
-export default Register;
+export default Login;

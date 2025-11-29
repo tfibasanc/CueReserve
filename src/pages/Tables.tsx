@@ -10,8 +10,8 @@ import { TABLE_TYPES, TABLE_STATUS } from '@/utils/constants';
 
 const Tables = () => {
   const [isLoading] = useState(false);
-  const [typeFilter, setTypeFilter] = useState('all');
-  const [statusFilter, setStatusFilter] = useState('all');
+  const [typeFilter, setTypeFilter] = useState<string>('all');
+  const [statusFilter, setStatusFilter] = useState<string>('all');
 
   const filteredTables = dummyTables.filter((table) => {
     const matchesType = typeFilter === 'all' || table.type === typeFilter;

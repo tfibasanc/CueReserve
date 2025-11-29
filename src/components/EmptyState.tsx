@@ -1,6 +1,15 @@
+import { LucideIcon } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 
-const EmptyState = ({ icon: Icon, title, description, actionLabel, onAction }) => {
+interface EmptyStateProps {
+  icon: LucideIcon;
+  title: string;
+  description: string;
+  actionLabel?: string;
+  onAction?: () => void;
+}
+
+const EmptyState = ({ icon: Icon, title, description, actionLabel, onAction }: EmptyStateProps) => {
   return (
     <div className="flex flex-col items-center justify-center space-y-4 py-12">
       <div className="rounded-full bg-muted p-6">

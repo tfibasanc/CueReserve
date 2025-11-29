@@ -1,6 +1,22 @@
-import { createContext, useContext, useState, useEffect } from 'react';
+import { createContext, useContext, useState, useEffect, ReactNode } from 'react';
 
-const AuthContext = createContext(undefined);
+interface User {
+  id: number;
+  name: string;
+  email: string;
+  role: 'customer' | 'admin' | 'staff';
+}
+
+interface AuthContextType {
+  user: User | null;
+  login: (email: string, password: string) => Promise<void>;
+  register: (name: string, email: string, password: string) => Promise<void>;
+  logout: () => void;
+  isAuthenticated: boolean;
+  isAdmin: boolean;
+}
+
+const AuthContext = createContext<AuthContextType | undefined>(undefined);
 
 export const useAuth = () => {
   const context = useContext(AuthContext);
@@ -10,8 +26,8 @@ export const useAuth = () => {
   return context;
 };
 
-export const AuthProvider = ({ children }) => {
-  const [user, setUser] = useState(null);
+export const AuthProvider = ({ children }: { children: ReactNode }) => {
+  const [user, setUser] = useState<User | null>(null);
 
   useEffect(() => {
     // Check for stored auth on mount
@@ -21,12 +37,12 @@ export const AuthProvider = ({ children }) => {
     }
   }, []);
 
-  const login = async (email, password) => {
+  const login = async (email: string, password: string) => {
     // Dummy login - replace with actual API call
     // Admin credentials: admin@cuereserve.com / admin123
     // User credentials: user@example.com / user123
     
-    let mockUser;
+    let mockUser: User;
     
     if (email === 'admin@cuereserve.com' && password === 'admin123') {
       mockUser = {
@@ -51,9 +67,9 @@ export const AuthProvider = ({ children }) => {
     localStorage.setItem('token', 'dummy-jwt-token');
   };
 
-  const register = async (name, email, password) => {
+  const register = async (name: string, email: string, password: string) => {
     // Dummy registration - replace with actual API call
-    const mockUser = {
+    const mockUser: User = {
       id: Date.now(),
       name,
       email,

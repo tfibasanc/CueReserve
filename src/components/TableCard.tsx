@@ -5,10 +5,20 @@ import { Users, Coins } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
 import { cn } from '@/lib/utils';
 
-const TableCard = ({ id, name, type, status, capacity, hourlyRate, image }) => {
+interface TableCardProps {
+  id: number;
+  name: string;
+  type: string;
+  status: string;
+  capacity: number;
+  hourlyRate: number;
+  image: string;
+}
+
+const TableCard = ({ id, name, type, status, capacity, hourlyRate, image }: TableCardProps) => {
   const navigate = useNavigate();
 
-  const getStatusColor = (status) => {
+  const getStatusColor = (status: string) => {
     switch (status) {
       case 'Available':
         return 'bg-[#34d399] text-white';
